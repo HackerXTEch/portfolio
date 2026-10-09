@@ -3,7 +3,7 @@
   "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "Personal portfolio for Salman Ansari - Astro static site.",
+  "description": "Personal portfolio for Shubhangi Raj - Astro static site.",
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",

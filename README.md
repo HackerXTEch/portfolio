@@ -1,6 +1,6 @@
 # salmanwnl.in
 
-Personal portfolio for **Salman Ansari**. Static site, built with
+Personal portfolio for **Shubhangi Raj**. Static site, built with
 [Astro](https://astro.build) and deployed on Vercel. Content comes from my
 résumé and my GitHub profile.
 
