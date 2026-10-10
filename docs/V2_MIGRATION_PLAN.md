@@ -70,7 +70,7 @@ Measured against the live site on 2026-12-10.
 | 5 | `og:image` is a **relative** path (`./assets/portrait.jpg`) — breaks every social card |
 | 6 | Blog posts declare `twitter:card=summary_large_image` but ship **no image** |
 | 7 | `analytics`, `blog`, `projects`, `resume`, `support` have **zero** Open Graph tags |
-| 8 | Home page `<title>` is bare `Salman Ansari` — no role or differentiator |
+| 8 | Home page `<title>` is bare `Shubhangi Raj` — no role or differentiator |
 | 9 | Structured data is `Person` on home + `BlogPosting` on posts only; no `WebSite`, `BreadcrumbList`, or `CollectionPage` |
 | 10 | Mojibake in `blog-connduit-v0-1-0.html` `<title>`: `â€”` (UTF-8 em dash read as cp1252) |
 

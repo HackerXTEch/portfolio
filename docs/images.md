@@ -372,10 +372,10 @@ import real from '@/assets/portrait-real.jpg';
 <div class="avatar-wrap" data-avatar role="button" tabindex="0" aria-label="Click photo to flip">
   <div class="avatar-card">
     <div class="avatar-face avatar-front">
-      <Avatar src={anime} alt="Anime portrait of Salman Ansari" size={128} class="avatar" priority />
+      <Avatar src={anime} alt="Anime portrait of Shubhangi Raj" size={128} class="avatar" priority />
     </div>
     <div class="avatar-face avatar-back">
-      <Avatar src={real} alt="Real portrait of Salman Ansari" size={128} class="avatar" />
+      <Avatar src={real} alt="Real portrait of Shubhangi Raj" size={128} class="avatar" />
     </div>
   </div>
 </div>
@@ -389,9 +389,9 @@ Blog byline (36x36, no class in v1 — `.author img` styles it positionally):
 
 ```astro
 <div class="author">
-  <Avatar src={anime} alt="Salman Ansari" size={36} />
+  <Avatar src={anime} alt="Shubhangi Raj" size={36} />
   <div>
-    <div class="author-name">Salman Ansari</div>
+    <div class="author-name">Shubhangi Raj</div>
     <div class="author-meta">…</div>
   </div>
 </div>
