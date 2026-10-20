@@ -53,13 +53,13 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <text x="140" y="178" font-family="${MONO}" font-size="62" font-weight="700"
         fill="${TEXT}" text-anchor="middle">S</text>
 
-  <text x="88" y="300" font-family="${UI}" font-size="76" font-weight="700" fill="${TEXT}">Salman Ansari</text>
-  <text x="88" y="356" font-family="${MONO}" font-size="30" fill="${ACCENT}">@salmanwnl44</text>
+  <text x="88" y="300" font-family="${UI}" font-size="76" font-weight="700" fill="${TEXT}">Shubhangi Raj</text>
+  <text x="88" y="356" font-family="${MONO}" font-size="30" fill="${ACCENT}">@HackerXTEch</text>
 
   <rect x="88" y="396" width="420" height="3" fill="url(#rule)"/>
 
-  <text x="88" y="462" font-family="${UI}" font-size="34" fill="${MUTED}">Building AI and computer-vision software.</text>
-  <text x="88" y="508" font-family="${UI}" font-size="34" fill="${MUTED}">Creator of Yavin, Connduit and Scarif.</text>
+  <text x="88" y="462" font-family="${UI}" font-size="34" fill="${MUTED}">Full-Stack Developer — Ranchi, Jharkhand, India.</text>
+  <text x="88" y="508" font-family="${UI}" font-size="34" fill="${MUTED}">EduPulse, UrbanFit, Urban Brew &amp; more.</text>
 
   <text x="88" y="576" font-family="${MONO}" font-size="26" fill="${FAINT}">salmanwnl.in</text>
 </svg>`;

@@ -77,8 +77,8 @@ SLUGS = (
 EXPECTED_BACK_LINK = '<a class="back-link" href="./blog">← all posts</a>'
 EXPECTED_POST_META_OPEN = '<div class="post-meta" style="margin-bottom:10px">'
 EXPECTED_AUTHOR = (
-    '<img src="./assets/portrait-anime.jpg" alt="Salman Ansari" width="36" height="36" />',
-    'Salman Ansari',
+    '<img src="./assets/portrait-anime.jpg" alt="Shubhangi Raj" width="36" height="36" />',
+    'Shubhangi Raj',
 )
 
 ARTICLE_RE = re.compile(r'<article class="article">(.*)</article>', re.S)
