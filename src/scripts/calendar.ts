@@ -182,70 +182,6 @@ window.addEventListener('resize', () => {
   }, 150);
 });
 
-// Exactly extracted from the GitHub profile contributions graph (505 contributions).
-const REAL_GITHUB_GRID: readonly number[][] = [
-  [0,1,0,0,0,0,0],[0,1,1,1,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,1,0],[0,0,0,0,1,0,0],
-  [1,0,1,0,1,1,0],[0,1,1,0,1,1,0],[1,1,0,1,0,0,0],[0,0,0,0,0,1,1],[0,0,0,0,1,0,0],
-  [0,0,1,0,0,0,0],[0,0,0,0,0,0,0],[1,0,0,0,0,0,0],[0,0,1,0,0,0,0],[0,0,0,0,0,0,0],
-  [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,1,0,0,0,0,0],[0,0,0,0,0,0,0],
-  [0,1,1,1,0,0,0],[0,1,0,0,0,0,0],[0,0,0,0,0,1,0],[0,0,1,1,1,0,0],[0,0,0,0,0,1,0],
-  [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,1,0,0,0,0,0],[0,0,0,0,0,0,0],
-  [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],
-  [0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,0,0,0,0,0,0],[0,1,0,1,0,0,0],[1,0,1,0,0,0,0],
-  [0,0,0,0,0,0,0],[0,0,0,1,0,0,0],[0,0,0,0,0,0,0],[0,1,1,1,1,0,1],[0,0,0,1,2,0,3],
-  [2,1,1,2,1,1,1],[1,1,1,1,1,2,4],[2,1,1,1,1,0,0],[0,0,0,0,0,0,1],[1,1,1,0,0,1,0],
-  [0,0,0,0,0,0,0],[1,0,0,0,0,0,0],[1,1,2,1,1,0,0]
-] as const;
-
-/**
- * Expand the snapshot grid into dated days, then nudge counts until they sum
- * to the verified 505 total. v1's algorithm, unchanged.
- */
-function getRealGitHubContributions(): RenderState {
-  const today = new Date();
-  today.setHours(0, 0, 0, 0);
-  const currentDow = today.getDay(); // 0..6
-  const startDate = new Date(today);
-  startDate.setDate(today.getDate() - (52 * 7 + currentDow));
-
-  const days: CalendarDay[] = [];
-  const d = new Date(startDate);
-  for (let c = 0; c < 53; c++) {
-    for (let r = 0; r < 7; r++) {
-      if (c === 52 && r > currentDow) break;
-      const lvl = REAL_GITHUB_GRID[c]?.[r] || 0;
-      let baseCount = 0;
-      if (lvl === 4) baseCount = 28;
-      else if (lvl === 3) baseCount = 17;
-      else if (lvl === 2) baseCount = 9;
-      else if (lvl === 1) baseCount = 4;
-      days.push({ date: d.toISOString().slice(0, 10), count: baseCount, level: lvl });
-      d.setDate(d.getDate() + 1);
-    }
-  }
-
-  const currentTotal = days.reduce((sum, item) => sum + item.count, 0);
-  let diff = 505 - currentTotal;
-  let idx = 0;
-  // Guard the loop: v1 relied on at least one levelled day existing to make
-  // progress, and would spin forever if the grid were ever all zeros.
-  let guard = days.length * 64;
-  while (diff !== 0 && guard-- > 0) {
-    if (days[idx].level > 0) {
-      if (diff > 0) {
-        days[idx].count++;
-        diff--;
-      } else if (diff < 0 && days[idx].count > 1) {
-        days[idx].count--;
-        diff++;
-      }
-    }
-    idx = (idx + 1) % days.length;
-  }
-
-  return { days, total: 505, label: '505 contributions in the last year' };
-}
-
 interface ContributionsApiResponse {
   contributions?: CalendarDay[];
 }
@@ -253,22 +189,20 @@ interface ContributionsApiResponse {
 function loadCalendar(): void {
   if (!calGrid) return;
 
-  // Render the verified snapshot immediately so the graph is never empty.
-  const realData = getRealGitHubContributions();
-  renderCalendar(realData.days, realData.total, realData.label);
-
-  // Upgrade to live data only if it is at least as complete as the snapshot.
   fetch('https://github-contributions-api.jogruber.de/v4/' + GITHUB_USER + '?y=last')
     .then((res) => (res.ok ? (res.json() as Promise<ContributionsApiResponse>) : null))
     .then((data) => {
-      if (!data || !Array.isArray(data.contributions) || !data.contributions.length) return;
+      if (!data || !Array.isArray(data.contributions) || !data.contributions.length) {
+        if (calTotal) calTotal.textContent = 'Contributions unavailable right now';
+        return;
+      }
       const days = data.contributions.slice(-371);
       const total = days.reduce((sum, day) => sum + (day.count || 0), 0);
-      if (total >= 505) {
-        renderCalendar(days, total, total.toLocaleString() + ' contributions in the last year');
-      }
+      renderCalendar(days, total, total.toLocaleString() + ' contributions in the last year');
     })
-    .catch(() => {});
+    .catch(() => {
+      if (calTotal) calTotal.textContent = 'Contributions unavailable right now';
+    });
 }
 
 onPageLoad(() => {
