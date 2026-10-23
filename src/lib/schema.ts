@@ -7,9 +7,10 @@
  * `CollectionPage` on the blog index.
  */
 export const SITE_URL = 'https://www.salmanwnl.in';
-export const AUTHOR_NAME = 'Salman Ansari';
-export const AUTHOR_GITHUB = 'https://github.com/salmanwnl44';
-export const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/salmanwnl/';
+export const AUTHOR_NAME = 'Shubhangi Raj';
+export const AUTHOR_GITHUB = 'https://github.com/HackerXTEch';
+export const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/shubhangiraj/';
+export const AUTHOR_X = 'https://x.com/ShubhBani0204';
 
 type Json = Record<string, unknown>;
 
@@ -22,15 +23,15 @@ export function person(): Json {
     '@type': 'Person',
     '@id': `${SITE_URL}/#person`,
     name: AUTHOR_NAME,
-    jobTitle: 'Software Developer',
-    email: 'mailto:salmanwnl4@gmail.com',
+    jobTitle: 'Full-Stack Developer',
+    email: 'mailto:shubh.sri7229@gmail.com',
     url: AUTHOR_GITHUB,
     image: abs('/og/default.png'),
     alumniOf: {
       '@type': 'CollegeOrUniversity',
       name: 'Birla Institute of Technology, Mesra',
     },
-    sameAs: [AUTHOR_GITHUB, AUTHOR_LINKEDIN],
+    sameAs: [AUTHOR_GITHUB, AUTHOR_LINKEDIN, AUTHOR_X],
   };
 }
 
@@ -42,7 +43,7 @@ export function website(): Json {
     url: `${SITE_URL}/`,
     name: AUTHOR_NAME,
     description:
-      'Portfolio of Salman Ansari — AI, computer vision and systems software. Creator of Yavin, Connduit and Scarif.',
+      'Portfolio of Shubhangi Raj — Full-Stack Developer turning ideas into seamless, real-world digital products from intuitive user interfaces to robust backend systems.',
     inLanguage: 'en',
     publisher: { '@id': `${SITE_URL}/#person` },
   };
