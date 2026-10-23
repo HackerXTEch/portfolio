@@ -7,7 +7,7 @@
  * on Astro's view-transition lifecycle instead.
  */
 
-export const GITHUB_USER = 'salmanwnl44';
+export const GITHUB_USER = 'HackerXTEch';
 
 /** Checked at init time rather than module-evaluation time, so a change to the
  *  OS setting is picked up on the next navigation. */
