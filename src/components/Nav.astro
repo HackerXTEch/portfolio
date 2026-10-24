@@ -40,6 +40,8 @@ function isActive(match: string): boolean {
   if (match === '/') return current === '/';
   // Blog posts live at /blog-<slug> and light up the Blog tab, as in v1.
   if (match === '/blog') return current === '/blog' || current.startsWith('/blog-');
+  // Project detail pages live at /project-<slug> and light up the Projects tab.
+  if (match === '/projects') return current === '/projects' || current.startsWith('/project-');
   return current === match;
 }
 ---
@@ -62,7 +64,7 @@ function isActive(match: string): boolean {
         ))
       }
     </ul>
-    <a class="nav-star" href="https://github.com/salmanwnl44" target="_blank" rel="noopener">
+    <a class="nav-star" href="https://github.com/HackerXTEch" target="_blank" rel="noopener">
       <svg class="star" viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true">
         <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.3-6.2 3.3L7 14.2 2 9.3l6.9-1L12 2Z"></path>
       </svg>
