@@ -82,14 +82,14 @@ const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 <meta property="og:title" content={ogTitle ?? title} />
 <meta property="og:description" content={ogDescription ?? description} />
 <meta property="og:url" content={canonical} />
-<meta property="og:site_name" content="Salman Ansari" />
+<meta property="og:site_name" content="Shubhangi Raj" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:image" content={imageUrl} />
 <meta property="og:image:alt" content={imageAlt ?? ogTitle ?? title} />
 
 {publishedTime && <meta property="article:published_time" content={publishedTime} />}
 {modifiedTime && <meta property="article:modified_time" content={modifiedTime} />}
-{ogType === 'article' && <meta property="article:author" content="Salman Ansari" />}
+{ogType === 'article' && <meta property="article:author" content="Shubhangi Raj" />}
 
 {/* Every page now ships an image, so the large card is always honest. */}
 <meta name="twitter:card" content="summary_large_image" />
@@ -98,6 +98,6 @@ const blocks = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 <meta name="twitter:image" content={imageUrl} />
 <meta name="twitter:image:alt" content={imageAlt ?? ogTitle ?? title} />
 
-<link rel="alternate" type="application/rss+xml" title="Salman Ansari — Blog" href={new URL('/rss.xml', site).href} />
+<link rel="alternate" type="application/rss+xml" title="Shubhangi Raj — Blog" href={new URL('/rss.xml', site).href} />
 
 {blocks.map((block) => <script type="application/ld+json" set:html={JSON.stringify(block)} />)}
