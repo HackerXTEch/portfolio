@@ -21,7 +21,7 @@ export async function GET(context: APIContext) {
   });
 
   return rss({
-    title: 'Salman Ansari — Blog',
+    title: 'Shubhangi Raj — Blog',
     description:
       'Build logs and engineering write-ups on Yavin, Connduit and Scarif — AI tooling, Rust systems and computer vision.',
     site: context.site ?? SITE_URL,
