@@ -94,7 +94,7 @@ export interface BlogPost {
 export const posts = [
   {
     slug: "blog-building-it-myself",
-    title: "I rebuilt what already existed, and I'd do it again — Salman Ansari",
+    title: "I rebuilt what already existed, and I'd do it again — Shubhangi Raj",
     description: "I spent months turning Monaco into a full IDE, then found an open-source project that already had most of it. Why that wasn't wasted work — and what changes from here.",
     ogTitle: "I rebuilt what already existed, and I'd do it again",
     ogDescription: "On building an IDE from scratch to understand it, and knowing when to stop.",
@@ -104,7 +104,7 @@ export const posts = [
     jsonLd: {
       headline: "I rebuilt what already existed, and I'd do it again",
       datePublished: "2026-04-29T11:24:31Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-welcome.jpg",
       keywords: null,
@@ -127,7 +127,7 @@ export const posts = [
   },
   {
     slug: "blog-connduit-engineering-record",
-    title: "41 Closed Issues, 36 Merged PRs: The Engineering Record Behind Connduit v0.0.1 — Salman Ansari",
+    title: "41 Closed Issues, 36 Merged PRs: The Engineering Record Behind Connduit v0.0.1 — Shubhangi Raj",
     description: "A retrospective on shipping Connduit v0.0.1 across 7 milestones, 41 closed issues, and 36 merged PRs — from a frozen spec pack and MSRV 1.85 CI gates to catching a sneaky Dependabot MSRV trap.",
     ogTitle: "41 Closed Issues, 36 Merged PRs: The Engineering Record Behind Connduit v0.0.1",
     ogDescription: "How breaking a Rust reverse proxy into 7 strict milestones (M00–M06) and atomic PRs kept v0.0.1 honest, tested, and shippable.",
@@ -137,7 +137,7 @@ export const posts = [
     jsonLd: {
       headline: "41 Closed Issues, 36 Merged PRs: The Engineering Record Behind Connduit v0.0.1",
       datePublished: "2026-11-29T04:48:00Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: null,
       keywords: null,
@@ -154,7 +154,7 @@ export const posts = [
   },
   {
     slug: "blog-connduit-v0-0-1",
-    title: "Shipping Connduit v0.0.1: Building a Spec-First HTTP Reverse Proxy in Rust — Salman Ansari",
+    title: "Shipping Connduit v0.0.1: Building a Spec-First HTTP Reverse Proxy in Rust — Shubhangi Raj",
     description: "Inside Connduit v0.0.1: a small, configurable HTTP/1.1 reverse proxy in Rust with one-pass TOML validation, segment-boundary routing, streaming forwarding, and six stable JSON error codes.",
     ogTitle: "Shipping Connduit v0.0.1: Building a Spec-First HTTP Reverse Proxy in Rust",
     ogDescription: "One HTTP/1.1 listener, 14 startup config rules, pure segment-boundary routing, origin-only streaming forwarding, and a 10-second response-header deadline.",
@@ -164,7 +164,7 @@ export const posts = [
     jsonLd: {
       headline: "Shipping Connduit v0.0.1: Building a Spec-First HTTP Reverse Proxy in Rust",
       datePublished: "2026-11-29T04:45:00Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: null,
       keywords: null,
@@ -181,7 +181,7 @@ export const posts = [
   },
   {
     slug: "blog-connduit-v0-1-0",
-    title: "Shipping Connduit v0.1.0: The Proxy Loop Took a Weekend, the Release Took Three Weeks — Salman Ansari",
+    title: "Shipping Connduit v0.1.0: The Proxy Loop Took a Weekend, the Release Took Three Weeks — Shubhangi Raj",
     description: "How Connduit v0.1.0 shipped across GitHub Releases, npm (@connduit/connduit), and crates.io with 297 tests, CycloneDX SBOMs, build provenance, and six real release pipeline failures along the way.",
     ogTitle: "Shipping Connduit v0.1.0: The Proxy Loop Took a Weekend, the Release Took Three Weeks",
     ogDescription: "297 tests, 15 PR checks, 4 release targets, 3 distribution channels, and the 6 real failures that broke the release pipeline before v0.1.0 landed.",
@@ -191,7 +191,7 @@ export const posts = [
     jsonLd: {
       headline: "Shipping Connduit v0.1.0: The Proxy Loop Took a Weekend, the Release Took Three Weeks",
       datePublished: "2026-12-05T15:15:00Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: null,
       keywords: null,
@@ -208,7 +208,7 @@ export const posts = [
   },
   {
     slug: "blog-introducing-yavin",
-    title: "Introducing Yavin: an AI-agentic code editor — Salman Ansari",
+    title: "Introducing Yavin: an AI-agentic code editor — Shubhangi Raj",
     description: "Announcing Yavin v1.4.0 — an AI-agentic code editor built for autonomous development: a Rust-based indexer with a 50-60x speed boost, model orchestration, multi-language AST parsing and an Active Context Engine.",
     ogTitle: "Introducing Yavin: an AI-agentic code editor",
     ogDescription: "Moving from assistance to autonomy — the v1.4.0 foundations behind Yavin.",
@@ -218,7 +218,7 @@ export const posts = [
     jsonLd: {
       headline: "Introducing Yavin: an AI-agentic code editor",
       datePublished: "2026-01-23T10:28:14Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-launch.jpg",
       keywords: "Yavin, AI agents, code editor, Rust, AST, developer tools",
@@ -241,7 +241,7 @@ export const posts = [
   },
   {
     slug: "blog-ipc-closure-bug",
-    title: "The closure trap hiding in an IPC handler — Salman Ansari",
+    title: "The closure trap hiding in an IPC handler — Shubhangi Raj",
     description: "A day auditing the bridge between Yavin's Python daemon, the Electron main process and the React frontend — and the JavaScript scope bug that silently returned null.",
     ogTitle: "The closure trap hiding in an IPC handler",
     ogDescription: "Auditing the Python daemon to Electron to React pipeline on Yavin.",
@@ -251,7 +251,7 @@ export const posts = [
     jsonLd: {
       headline: "The closure trap hiding in an IPC handler",
       datePublished: "2026-04-11T16:54:39Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-welcome.jpg",
       keywords: null,
@@ -274,7 +274,7 @@ export const posts = [
   },
   {
     slug: "blog-multi-agent-backend",
-    title: "Building a multi-agent backend from scratch — Salman Ansari",
+    title: "Building a multi-agent backend from scratch — Shubhangi Raj",
     description: "Two days of deep work on Yavin: a three-tier agent hierarchy, a guardrails layer with file locks and capability tiers, a six-point hook pipeline, in-process MCP servers and a real-time debug panel.",
     ogTitle: "Building a multi-agent backend from scratch",
     ogDescription: "Agent hierarchy, guardrails, hooks and infrastructure — and the real difficulty: composability without coupling.",
@@ -284,7 +284,7 @@ export const posts = [
     jsonLd: {
       headline: "Building a multi-agent backend from scratch",
       datePublished: "2026-04-18T13:13:19Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-agent-steps.jpg",
       keywords: null,
@@ -307,7 +307,7 @@ export const posts = [
   },
   {
     slug: "blog-multi-provider-mcp",
-    title: "Multi-provider agents, MCP, and showing the model think — Salman Ansari",
+    title: "Multi-provider agents, MCP, and showing the model think — Shubhangi Raj",
     description: "A batch of AI infrastructure work on Yavin: Groq and Ollama running as full agents, a complete MCP client and registry, a stream-safe thinking-block parser, and one file for every system prompt.",
     ogTitle: "Multi-provider agents, MCP, and showing the model think",
     ogDescription: "Groq and Ollama as full agents, MCP integration, and a collapsible reasoning block.",
@@ -317,7 +317,7 @@ export const posts = [
     jsonLd: {
       headline: "Multi-provider agents, MCP, and showing the model think",
       datePublished: "2026-04-12T17:31:02Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-agent-steps.jpg",
       keywords: null,
@@ -340,7 +340,7 @@ export const posts = [
   },
   {
     slug: "blog-sandboxing-test-runs",
-    title: "Running untrusted tests without handing over the machine — Salman Ansari",
+    title: "Running untrusted tests without handing over the machine — Shubhangi Raj",
     description: "The sandboxed test engine behind Yavin: what it blocks, and why time limits and cancellation were the hard part.",
     ogTitle: "Running untrusted tests without handing over the machine",
     ogDescription: "The sandboxed test engine behind Yavin, built in Rust and Tauri.",
@@ -360,7 +360,7 @@ export const posts = [
   },
   {
     slug: "blog-yavin-architect",
-    title: "Designing Yavin Architect: The Verification Harness That Keeps AI Agents From Drifting — Salman Ansari",
+    title: "Designing Yavin Architect: The Verification Harness That Keeps AI Agents From Drifting — Shubhangi Raj",
     description: "A deep dive into Yavin Architect: an append-only cryptographic ledger, single-writer Arbiter, Temporal design sessions, pure checks engine, and a dual-backend knowledge plane built to keep AI agents grounded.",
     ogTitle: "Designing Yavin Architect: The Verification Harness That Keeps AI Agents From Drifting",
     ogDescription: "Single-writer Arbiter, append-only ledger, deterministic Temporal workflows, pure checks, and a claim-first knowledge graph built alongside Yavin.",
@@ -370,7 +370,7 @@ export const posts = [
     jsonLd: {
       headline: "Designing Yavin Architect: The Verification Harness That Keeps AI Agents From Drifting",
       datePublished: "2026-11-16T12:00:00Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: null,
       keywords: null,
@@ -387,7 +387,7 @@ export const posts = [
   },
   {
     slug: "blog-yavin-stack",
-    title: "The stack behind Yavin: intelligence as infrastructure — Salman Ansari",
+    title: "The stack behind Yavin: intelligence as infrastructure — Shubhangi Raj",
     description: "Building an AI editor that understands code is not building an AI wrapper. The multi-agent architecture behind Yavin — planning, exploration, coding and validation — and the stack underneath it.",
     ogTitle: "The stack behind Yavin: intelligence as infrastructure",
     ogDescription: "A multi-agent system where planning, exploration, coding and validation reason over the entire codebase.",
@@ -397,7 +397,7 @@ export const posts = [
     jsonLd: {
       headline: "The stack behind Yavin: intelligence as infrastructure",
       datePublished: "2026-01-24T16:33:25Z",
-      authorName: "Salman Ansari",
+      authorName: "Shubhangi Raj",
       authorUrl: "https://github.com/salmanwnl44",
       image: "./assets/blog/yavin-stack-2.jpg",
       keywords: "Yavin, multi-agent, AI, devtools, software engineering, architecture",
