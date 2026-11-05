@@ -23,12 +23,12 @@ export interface Route {
 }
 
 export const TOP_LEVEL_ROUTES: Route[] = [
-  { path: '/', title: 'Salman Ansari', h1: 'Salman Ansari' },
-  { path: '/projects', title: 'Projects — Salman Ansari', h1: '/projects' },
-  { path: '/blog', title: 'Blog — Salman Ansari', h1: '/blog' },
-  { path: '/resume', title: 'Resume — Salman Ansari', h1: '/resume' },
-  { path: '/analytics', title: 'Analytics — Salman Ansari', h1: '/analytics' },
-  { path: '/support', title: 'Support — Salman Ansari', h1: '/support' },
+  { path: '/', title: 'Shubhangi Raj', h1: 'Shubhangi Raj' },
+  { path: '/projects', title: 'Projects — Shubhangi Raj', h1: '/projects' },
+  { path: '/blog', title: 'Blog — Shubhangi Raj', h1: '/blog' },
+  { path: '/resume', title: 'Resume — Shubhangi Raj', h1: '/resume' },
+  { path: '/analytics', title: 'Analytics — Shubhangi Raj', h1: '/analytics' },
+  { path: '/support', title: 'Support — Shubhangi Raj', h1: '/support' },
 ];
 
 export const POST_SLUGS = [

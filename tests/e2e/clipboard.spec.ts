@@ -12,7 +12,7 @@ import { test, expect, waitForBehaviour } from '../fixtures';
  * reason the suite runs a single project.
  */
 
-const EMAIL = 'salmanwnl4@gmail.com';
+const EMAIL = 'shubh.sri7229@gmail.com';
 
 async function readClipboard(page: import('@playwright/test').Page): Promise<string> {
   return page.evaluate(() => navigator.clipboard.readText());

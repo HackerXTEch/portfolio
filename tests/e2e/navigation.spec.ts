@@ -14,7 +14,7 @@ import { test, expect, waitForBehaviour } from '../fixtures';
  * 1. **`document.title` is right on every route after an in-browser
  *    navigation.** This is the v1 regression -- its router swapped content and
  *    left the title alone, so every page after the first reported itself as
- *    "Salman Ansari" to the tab, the history entry and the accessibility tree.
+ *    "Shubhangi Raj" to the tab, the history entry and the accessibility tree.
  *    A full page load makes it true for free, which is precisely the argument
  *    for dropping the router; the assertion stays because it is the thing that
  *    must never regress again, whichever mechanism is in place.
@@ -55,22 +55,22 @@ test.describe('navigation', () => {
   test('clicking through the nav gives each page its own title and content', async ({ page }) => {
     await page.goto('/');
     await waitForBehaviour(page);
-    await expect(page).toHaveTitle('Salman Ansari');
+    await expect(page).toHaveTitle('Shubhangi Raj');
 
     await navigate(page, 'Projects');
-    await expect(page).toHaveTitle('Projects — Salman Ansari');
+    await expect(page).toHaveTitle('Projects — Shubhangi Raj');
     await expect(page.locator('h1')).toHaveText('/projects');
 
     await navigate(page, 'Blog');
-    await expect(page).toHaveTitle('Blog — Salman Ansari');
+    await expect(page).toHaveTitle('Blog — Shubhangi Raj');
     await expect(page.locator('h1')).toHaveText('/blog');
 
     await navigate(page, 'Support');
-    await expect(page).toHaveTitle('Support — Salman Ansari');
+    await expect(page).toHaveTitle('Support — Shubhangi Raj');
 
     await navigate(page, 'Home');
-    await expect(page).toHaveTitle('Salman Ansari');
-    await expect(page.locator('h1')).toHaveText('Salman Ansari');
+    await expect(page).toHaveTitle('Shubhangi Raj');
+    await expect(page.locator('h1')).toHaveText('Shubhangi Raj');
   });
 
   test('navigating into a blog post gives the post its own title', async ({ page }) => {
@@ -81,7 +81,7 @@ test.describe('navigation', () => {
     await page.waitForURL('**/blog-yavin-stack');
 
     await expect(page).toHaveTitle(
-      'The stack behind Yavin: intelligence as infrastructure — Salman Ansari',
+      'The stack behind Yavin: intelligence as infrastructure — Shubhangi Raj',
     );
     await expect(page.locator('h1.article-title')).toHaveText(
       'The stack behind Yavin: intelligence as infrastructure',
@@ -121,11 +121,11 @@ test.describe('navigation', () => {
     await page.goto('/');
     await waitForBehaviour(page);
     await navigate(page, 'Analytics');
-    await expect(page).toHaveTitle('Analytics — Salman Ansari');
+    await expect(page).toHaveTitle('Analytics — Shubhangi Raj');
 
     await page.goBack();
-    await expect(page).toHaveTitle('Salman Ansari');
-    await expect(page.locator('h1')).toHaveText('Salman Ansari');
+    await expect(page).toHaveTitle('Shubhangi Raj');
+    await expect(page.locator('h1')).toHaveText('Shubhangi Raj');
     // And the behaviours come back with it -- a back navigation can be served
     // from the back/forward cache, where `DOMContentLoaded` does not fire
     // again.

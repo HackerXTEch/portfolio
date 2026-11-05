@@ -16,7 +16,7 @@ test.describe('404', () => {
     const response = await page.goto('/this-route-does-not-exist');
     expect(response?.status()).toBe(404);
 
-    await expect(page).toHaveTitle('404 — Salman Ansari');
+    await expect(page).toHaveTitle('404 — Shubhangi Raj');
     await expect(page.locator('h1')).toHaveCount(1);
     await expect(page.locator('h1')).toHaveText('/404');
 
@@ -34,7 +34,7 @@ test.describe('404', () => {
     // where it is most needed.
     const response = await page.goto('/a/b/c');
     expect(response?.status()).toBe(404);
-    await expect(page).toHaveTitle('404 — Salman Ansari');
+    await expect(page).toHaveTitle('404 — Shubhangi Raj');
 
     const hrefs = await page
       .locator('.section .btn')
@@ -130,7 +130,7 @@ test.describe('404', () => {
 
     await page.locator('.section .btn', { hasText: 'Projects' }).click();
     await page.waitForURL('**/projects');
-    await expect(page).toHaveTitle('Projects — Salman Ansari');
+    await expect(page).toHaveTitle('Projects — Shubhangi Raj');
     await expect(page.locator('h1')).toHaveText('/projects');
   });
 
