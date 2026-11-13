@@ -1,0 +1,19 @@
+<p>When I started building <a class="link" href="./project-edupulse">EduPulse</a>, I didn't want just another notebook that prints an accuracy score. I wanted to build a complete, usable system that helps academic advisors understand <em>why</em> a student might be at risk of dropping out — and what can actually help.</p>
+
+<h2>How it works</h2>
+<ul class="list">
+  <li><strong>Ensemble ML models:</strong> Trained Random Forest, XGBoost, and LightGBM on 50K+ student records, achieving a <strong>98.7% F1-score</strong>.</li>
+  <li><strong>FastAPI backend:</strong> Built Pydantic-validated REST endpoints — <code>/predict/dropout</code>, <code>/predict/analyze</code>, and <code>/chat/student</code> — so predictions and explanations are cleanly served over an API.</li>
+  <li><strong>RAG explainable AI:</strong> Used LangChain, ChromaDB vector storage, and the Groq API to ground LLM explanations in historical teacher notes instead of generic guesses.</li>
+  <li><strong>What-If simulator:</strong> Lets advisors tweak inputs and re-run inference dynamically to see how specific interventions could reduce dropout risk.</li>
+  <li><strong>Streamlit dashboard:</strong> A dual-column layout pairing a conversational AI mentor with Plotly visualizations and detailed risk reports.</li>
+</ul>
+
+<h2>What I learned building it</h2>
+<p>Connecting machine learning, RAG retrieval, a FastAPI backend, and a clean frontend dashboard taught me way more than any single class assignment. Debugging how all those pieces talk to each other is where the real learning happened.</p>
+
+<h2>Check out the project</h2>
+<ul class="list">
+  <li><strong>Project page:</strong> <a class="link" href="./project-edupulse">EduPulse case study</a></li>
+  <li><strong>Source code:</strong> <a class="link" href="https://github.com/HackerXTEch/EduPulse" target="_blank" rel="noopener">github.com/HackerXTEch/EduPulse</a></li>
+</ul>
