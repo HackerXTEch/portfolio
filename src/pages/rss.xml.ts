@@ -23,7 +23,7 @@ export async function GET(context: APIContext) {
   return rss({
     title: 'Shubhangi Raj — Blog',
     description:
-      'Build logs and engineering write-ups on Yavin, Connduit and Scarif — AI tooling, Rust systems and computer vision.',
+      'Simple notes by Shubhangi Raj on certificates, workshops, internships, and full-stack projects.',
     site: context.site ?? SITE_URL,
     trailingSlash: false,
     items: sorted.map((post) => ({
