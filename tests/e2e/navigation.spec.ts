@@ -77,14 +77,14 @@ test.describe('navigation', () => {
     await page.goto('/blog');
     await waitForBehaviour(page);
 
-    await page.locator('a.post-card[href$="blog-yavin-stack"]').click();
-    await page.waitForURL('**/blog-yavin-stack');
+    await page.locator('a.post-card[href$="blog-building-edupulse"]').click();
+    await page.waitForURL('**/blog-building-edupulse');
 
     await expect(page).toHaveTitle(
-      'The stack behind Yavin: intelligence as infrastructure — Shubhangi Raj',
+      'Building EduPulse: My First End-to-End ML + RAG Project — Shubhangi Raj',
     );
     await expect(page.locator('h1.article-title')).toHaveText(
-      'The stack behind Yavin: intelligence as infrastructure',
+      'Building EduPulse: My First End-to-End ML + RAG Project',
     );
   });
 
