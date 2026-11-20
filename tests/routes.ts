@@ -32,17 +32,13 @@ export const TOP_LEVEL_ROUTES: Route[] = [
 ];
 
 export const POST_SLUGS = [
-  'blog-building-it-myself',
-  'blog-connduit-engineering-record',
-  'blog-connduit-v0-0-1',
-  'blog-connduit-v0-1-0',
-  'blog-introducing-yavin',
-  'blog-ipc-closure-bug',
-  'blog-multi-agent-backend',
-  'blog-multi-provider-mcp',
-  'blog-sandboxing-test-runs',
-  'blog-yavin-architect',
-  'blog-yavin-stack',
+  'blog-building-edupulse',
+  'blog-wscube-full-stack-engineering',
+  'blog-be10x-ai-tools-workshop',
+  'blog-asoobi-internship',
+  'blog-jobaaj-product-management',
+  'blog-zaptriq-digital-marketing',
+  'blog-officemaster-power-bi',
 ] as const;
 
 /**
@@ -82,10 +78,11 @@ export const ALL_ROUTES: Route[] = [...TOP_LEVEL_ROUTES, ...POST_ROUTES];
 export const A11Y_SAMPLE: string[] = [
   '/',
   '/projects',
+  '/project-edupulse',
   '/blog',
   '/resume',
   '/analytics',
   '/support',
-  '/blog-yavin-stack',
+  '/blog-building-edupulse',
   '/404',
 ];
