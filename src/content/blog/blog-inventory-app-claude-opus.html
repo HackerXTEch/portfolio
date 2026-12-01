@@ -1,0 +1,31 @@
+<p>I had a free weekend and wanted to try a little experiment: build a real, full-stack inventory management app from scratch while using <strong>Claude Opus</strong> as my pair programmer the entire way through. Not to blindly copy-paste code and call it a day — I actually wanted to see what it's like to plan architecture, write code, test edge cases, and write documentation alongside an AI collaborator.</p>
+
+<figure class="figure">
+  <img
+    src="./assets/linkedin/claude-opus-app.jpg"
+    alt="Screenshot from Shubhangi Raj's LinkedIn post about building a full-stack inventory management app with Claude Opus"
+    width="800"
+    height="500"
+    loading="lazy"
+  />
+  <figcaption>Weekend build snapshot — inventory management app built with Claude Opus.</figcaption>
+</figure>
+
+<h2>What actually happened during the weekend</h2>
+<p>I started with a plain-English spec describing what the inventory app needed to do. From there, we moved surprisingly fast — and three things really stood out to me:</p>
+
+<ul class="list">
+  <li><strong>A real database and backend, not a mock:</strong> We scaffolded the full schema and Express backend with <strong>9 PostgreSQL 16 tables</strong> and JWT authentication, then tested the routes end-to-end against a real running database instead of fake arrays.</li>
+  <li><strong>Testing concurrency like a real store:</strong> This was my favorite part. I fired <strong>5 concurrent orders</strong> all competing for 40 units of stock at the exact same moment. Exactly the right number went through, the rest were cleanly rejected, and zero units were oversold.</li>
+  <li><strong>Documentation written alongside the code:</strong> Instead of promising myself "I'll write the README later" (we all know how that goes), we generated a full README with setup steps, an ER diagram, and an endpoint reference right alongside the codebase.</li>
+</ul>
+
+<h2>The moment that actually changed how I work</h2>
+<p>Before this weekend, I mostly thought of AI coding tools as a faster way to type boilerplate. What caught me off guard was getting a <strong>second opinion on architecture decisions before I had even written a single line of code</strong>. Talking through how stock updates should behave under pressure caught a concurrency bug — the sneaky kind most developers don't notice until real traffic hits production.</p>
+
+<p>To be clear, I still read, review, and test everything myself. For me, AI is a collaborator, not autopilot. You still have to understand what's happening in your database and why a test passed. But honestly? The speed from blank folder to working, tested first version was wild.</p>
+
+<h2>Read the original post</h2>
+<ul class="list">
+  <li><strong>LinkedIn post (1 Oct 2026):</strong> <a class="link" href="https://www.linkedin.com/posts/shubhangiraj_fullstackdeveloper-softwareengineering-activity-7511258705913483264-hoyt" target="_blank" rel="noopener">View on LinkedIn →</a> (<a class="link" href="https://lnkd.in/p/dSegwzaq" target="_blank" rel="noopener">short link</a>)</li>
+</ul>
