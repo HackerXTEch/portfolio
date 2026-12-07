@@ -1,19 +1,23 @@
-<p>When I started building <a class="link" href="./project-edupulse">EduPulse</a>, I didn't want just another notebook that prints an accuracy score. I wanted to build a complete, usable system that helps academic advisors understand <em>why</em> a student might be at risk of dropping out — and what can actually help.</p>
+<p>When I first thought about building <a class="link" href="./project-edupulse">EduPulse</a>, I didn't want it to be just another college ML notebook where you train a model, print an accuracy score, and forget about it. In real life, a raw percentage like "72% risk" doesn't actually help a teacher or advisor know what to say to a struggling student. I wanted to build something complete — something that predicts risk, explains <em>why</em> in normal human language, and suggests practical next steps.</p>
 
-<h2>How it works</h2>
+<h2>Breaking it down piece by piece</h2>
+<p>Because this was my first full end-to-end ML and RAG platform, I kept things organized by splitting the project into clear layers instead of jamming everything into one messy script:</p>
+
 <ul class="list">
-  <li><strong>Ensemble ML models:</strong> Trained Random Forest, XGBoost, and LightGBM on 50K+ student records, achieving a <strong>98.7% F1-score</strong>.</li>
-  <li><strong>FastAPI backend:</strong> Built Pydantic-validated REST endpoints — <code>/predict/dropout</code>, <code>/predict/analyze</code>, and <code>/chat/student</code> — so predictions and explanations are cleanly served over an API.</li>
-  <li><strong>RAG explainable AI:</strong> Used LangChain, ChromaDB vector storage, and the Groq API to ground LLM explanations in historical teacher notes instead of generic guesses.</li>
-  <li><strong>What-If simulator:</strong> Lets advisors tweak inputs and re-run inference dynamically to see how specific interventions could reduce dropout risk.</li>
-  <li><strong>Streamlit dashboard:</strong> A dual-column layout pairing a conversational AI mentor with Plotly visualizations and detailed risk reports.</li>
+  <li><strong>The dataset and ensemble models:</strong> I worked with 50K+ student records (academic, behavioral, and socioeconomic features) and trained three models — Random Forest, XGBoost, and LightGBM — in one pipeline, reaching a <strong>98.7% F1-score</strong>.</li>
+  <li><strong>The FastAPI backend:</strong> To make the models usable by any frontend, I wrapped them in Pydantic-validated REST endpoints: <code>/predict/dropout</code> for risk scores and math-based What-If estimates, <code>/predict/analyze</code> for LLM reasoning and intervention plans, and <code>/chat/student</code> for the AI mentor.</li>
+  <li><strong>Explaining the "why" with RAG:</strong> Instead of letting an LLM guess generic advice, I connected LangChain, ChromaDB vector storage, and the Groq API to retrieve historical teacher notes. Grounding the answers in real past notes keeps explanations way more helpful and reduces random hallucinations.</li>
+  <li><strong>The What-If simulator:</strong> Advisors can tweak inputs (like attendance or study habits) and watch the system re-run model inference live to see how much risk could drop. That turns a scary prediction into an actual plan.</li>
+  <li><strong>The Streamlit dashboard:</strong> I designed a clean dual-column layout so users get a friendly AI mentor chat on the left, while charts, Plotly visualizations, radar views, and full reports open cleanly in an artifact panel on the right.</li>
 </ul>
 
-<h2>What I learned building it</h2>
-<p>Connecting machine learning, RAG retrieval, a FastAPI backend, and a clean frontend dashboard taught me way more than any single class assignment. Debugging how all those pieces talk to each other is where the real learning happened.</p>
+<h2>What surprised me while building it</h2>
+<p>Training the model honestly felt like the easiest part. The real learning happened when I had to connect everything — getting the API schemas right, making sure ChromaDB retrieval returned relevant context, handling slow LLM responses gracefully, and designing a dashboard that didn't feel cluttered.</p>
 
-<h2>Check out the project</h2>
+<p>If you're a student trying to make your ML projects stand out, my honest advice is to put a real API and a clean UI in front of your model. You learn ten times more the moment everything has to talk to each other properly.</p>
+
+<h2>Explore the project</h2>
 <ul class="list">
-  <li><strong>Project page:</strong> <a class="link" href="./project-edupulse">EduPulse case study</a></li>
+  <li><strong>Full case study:</strong> <a class="link" href="./project-edupulse">EduPulse project page →</a></li>
   <li><strong>Source code:</strong> <a class="link" href="https://github.com/HackerXTEch/EduPulse" target="_blank" rel="noopener">github.com/HackerXTEch/EduPulse</a></li>
 </ul>
