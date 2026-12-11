@@ -32,13 +32,20 @@ export const TOP_LEVEL_ROUTES: Route[] = [
 ];
 
 export const POST_SLUGS = [
+  'blog-devfest-ranchi-2026',
+  'blog-bit-mesra-convocation',
   'blog-building-edupulse',
+  'blog-inventory-app-claude-opus',
+  'blog-google-crash-course-python',
   'blog-wscube-full-stack-engineering',
+  'blog-outskill-genai-mastermind',
   'blog-be10x-ai-tools-workshop',
+  'blog-jobaaj-data-analytics',
   'blog-asoobi-internship',
   'blog-jobaaj-product-management',
   'blog-zaptriq-digital-marketing',
   'blog-officemaster-power-bi',
+  'blog-100-days-python-day-45',
 ] as const;
 
 /**
