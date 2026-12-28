@@ -423,12 +423,11 @@ button {
   object-fit: cover;
   border: 1px solid var(--border-default);
   background: var(--bg-skeleton);
-  filter: grayscale(1);
-  transition: filter var(--duration-slow) ease;
+  transition: transform var(--duration-slow) ease;
 }
 
 .avatar-wrap:hover .avatar {
-  filter: grayscale(0);
+  transform: scale(1.02);
 }
 
 .qr-face {
@@ -954,8 +953,9 @@ a:active {
 .exp-logo img {
   width: 100%;
   height: 100%;
-  object-fit: contain;
-  padding: 5px;
+  object-fit: cover;
+  background: #fff;
+  padding: 0;
 }
 
 .exp-main {
@@ -1795,7 +1795,6 @@ a:active {
   height: 36px;
   border-radius: 50%;
   object-fit: cover;
-  filter: grayscale(1);
   border: 1px solid var(--accent-blue);
 }
 
