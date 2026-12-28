@@ -12,7 +12,7 @@ Filenames encode the v1 URL: `cdn.simpleicons.org/rust/f74c00` -> `rust-f74c00.s
 The icon artwork is CC0; the brand marks remain the property of their owners
 and are used here to identify the technologies, as Simple Icons intends.
 
-The QR encodes `https://github.com/salmanwnl44` -- the same payload v1 asked
+The QR encodes `https://github.com/HackerXTEch` -- the same payload v1 asked
 the API for. SVG rather than v1's 220x220 PNG, so it stays sharp at any size.
 
 ## Refreshing
