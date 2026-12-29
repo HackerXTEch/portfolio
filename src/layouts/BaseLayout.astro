@@ -1,13 +1,6 @@
 ---
 /**
  * The single document shell for every page.
- *
- * v1 copy-pasted this <head> and chrome into 17 separate .html files, which is
- * how the mojibake, the missing canonicals and the inconsistent Open Graph
- * tags diverged between pages. There is now one copy.
- *
- * All crawler- and scraper-facing metadata is delegated to <Seo>, which every
- * page configures through this layout's props.
  */
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
@@ -15,17 +8,13 @@ import Footer from '../components/Footer.astro';
 import Seo from '../components/Seo.astro';
 import type { Props as SeoProps } from '../components/Seo.astro';
 
-/** Everything <Seo> understands, plus the page shell's own options. */
 interface Props extends SeoProps {
-  /** Optional class on <body>. v1 used none; kept for per-page hooks. */
   bodyClass?: string;
 }
 
 const { bodyClass, ...seo } = Astro.props;
 const { title, description } = seo;
 
-
-// v1's favicon: an inline SVG data URI, kept byte-identical.
 const favicon =
   "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>" +
   "<rect width='100' height='100' rx='22' fill='%230b0d0e'/>" +
@@ -47,11 +36,6 @@ const favicon =
 
     <link rel="icon" href={favicon} />
 
-    {/*
-      Fonts are same-origin and preloaded, replacing v1's blocking <link> to
-      fonts.googleapis.com. `crossorigin` is required on font preloads even
-      same-origin, or the browser fetches the file a second time.
-    */}
     <link
       rel="preload"
       href="/fonts/figtree-latin-variable.woff2"
@@ -67,22 +51,6 @@ const favicon =
       crossorigin
     />
 
-    {/*
-      No view-transitions router. It cost 16.7 KB on every page to reproduce
-      v1's in-place content swap; `prefetch` in astro.config fetches the next
-      document on hover for ~1 KB instead, which with immutable asset caching
-      makes an ordinary navigation feel the same. It also removes a whole
-      class of bug: v1's hand-rolled router swapped content without updating
-      <title>, the description or the canonical link.
-    */}
-
-    {/*
-      Site-wide behaviour. Astro bundles and defers these as one module per
-      page. Everything else is opted into per page via
-      src/components/behaviour/*, so the 12 pages that need only the footer
-      clock no longer parse the calendar renderer, the spark physics or the
-      WebAudio code that v1's single 35 KB main.js forced on all 17 pages.
-    */}
     <script>
       import '../scripts/clock';
       import '../scripts/sparks';
@@ -91,8 +59,6 @@ const favicon =
 
     <slot name="head" />
   </head>
-
-
 
   <body class={bodyClass}>
     <a class="skip-link" href="#main">Skip to content</a>
