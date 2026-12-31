@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs — Shubhangi Raj</title>
+    <meta name="description" content="Lessons from working as a Web Developer Intern at ASOOBI Pvt Ltd — performance optimization, Tailwind UI revamp, and reusable React components.">
+    <meta name="author" content="Shubhangi Raj">
+    <meta name="theme-color" content="#0b0d0e">
+
+    <link rel="canonical" href="https://hackerxtech.github.io/portfolio/blog-asoobi-internship">
+
+
+<meta property="og:type" content="article">
+<meta property="og:title" content="My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs">
+<meta property="og:description" content="How client-side caching, lazy loading, Tailwind CSS, and reusable components made real-world pages faster and cleaner.">
+<meta property="og:url" content="https://hackerxtech.github.io/portfolio/blog-asoobi-internship">
+<meta property="og:site_name" content="Shubhangi Raj">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://hackerxtech.github.io/portfolio/og/default.png">
+<meta property="og:image:alt" content="My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs">
+
+<meta property="article:published_time" content="2026-04-15T10:00:00Z">
+
+<meta property="article:author" content="Shubhangi Raj">
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs">
+<meta name="twitter:description" content="How client-side caching, lazy loading, Tailwind CSS, and reusable components made real-world pages faster and cleaner.">
+<meta name="twitter:image" content="https://hackerxtech.github.io/portfolio/og/default.png">
+<meta name="twitter:image:alt" content="My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs">
+
+<link rel="alternate" type="application/rss+xml" title="Shubhangi Raj — Blog" href="https://hackerxtech.github.io/portfolio/rss.xml">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://hackerxtech.github.io/portfolio/blog-asoobi-internship#post","headline":"My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs","description":"How client-side caching, lazy loading, Tailwind CSS, and reusable components made real-world pages faster and cleaner.","url":"https://hackerxtech.github.io/portfolio/blog-asoobi-internship","mainEntityOfPage":{"@type":"WebPage","@id":"https://hackerxtech.github.io/portfolio/blog-asoobi-internship"},"image":"https://hackerxtech.github.io/portfolio/og/default.png","author":{"@id":"https://hackerxtech.github.io/portfolio/#person"},"publisher":{"@id":"https://hackerxtech.github.io/portfolio/#person"},"isPartOf":{"@id":"https://hackerxtech.github.io/portfolio/#website"},"inLanguage":"en","datePublished":"2026-04-15T10:00:00Z","dateModified":"2026-04-15T10:00:00Z","keywords":"Internship, React, Tailwind CSS, ASOOBI Pvt Ltd"}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hackerxtech.github.io/portfolio/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://hackerxtech.github.io/portfolio/blog"},{"@type":"ListItem","position":3,"name":"My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs","item":"https://hackerxtech.github.io/portfolio/blog-asoobi-internship"}]}</script>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0d0e'/><text x='50' y='68' font-family='monospace' font-size='56' font-weight='700' fill='%23ffffff' text-anchor='middle'>S</text></svg>">
+
+    <link rel="preload" href="/portfolio/fonts/figtree-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/portfolio/fonts/jetbrains-mono-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script type="module" src="/portfolio/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BOHbIZYi.js"></script>
+
+    
+  <link rel="stylesheet" href="/portfolio/_astro/BaseLayout.-L03YBHl.css">
+<style>@layer astro.images{:where([data-astro-image]){height:auto}:where([data-astro-image=full-width]){width:100%}:where([data-astro-image=constrained]){max-width:100%}[data-astro-image-fit=fill]{object-fit:fill}[data-astro-image-fit=contain]{object-fit:contain}[data-astro-image-fit=cover]{object-fit:cover}[data-astro-image-fit=scale-down]{object-fit:scale-down}[data-astro-image-pos=top]{object-position:top}[data-astro-image-pos=bottom]{object-position:bottom}[data-astro-image-pos=left]{object-position:left}[data-astro-image-pos=right]{object-position:right}[data-astro-image-pos=center]{object-position:center}[data-astro-image-pos=top-left]{object-position:top left}[data-astro-image-pos=top-right]{object-position:top right}[data-astro-image-pos=top-center]{object-position:top center}[data-astro-image-pos=bottom-left]{object-position:bottom left}[data-astro-image-pos=bottom-right]{object-position:bottom right}[data-astro-image-pos=bottom-center]{object-position:bottom center}[data-astro-image-pos=left-top]{object-position:left top}[data-astro-image-pos=left-bottom]{object-position:left bottom}[data-astro-image-pos=left-center]{object-position:left center}[data-astro-image-pos=right-top]{object-position:right top}[data-astro-image-pos=right-bottom]{object-position:right bottom}[data-astro-image-pos=right-center]{object-position:right center}[data-astro-image-pos=center-top]{object-position:center top}[data-astro-image-pos=center-bottom]{object-position:center bottom}[data-astro-image-pos=center-left]{object-position:center left}[data-astro-image-pos=center-right]{object-position:center right}}
+</style><script type="module" src="/portfolio/_astro/page.B3sWyS9n.js"></script></head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Primary">
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li>
+            <a href="/portfolio/" class="nav-link">Home</a>
+          </li><li>
+            <a href="/portfolio/projects" class="nav-link">Projects</a>
+          </li><li>
+            <a href="/portfolio/blog" class="nav-link is-active" aria-current="page">Blog</a>
+          </li><li>
+            <a href="/portfolio/resume" class="nav-link">Resume</a>
+          </li><li>
+            <a href="/portfolio/analytics" class="nav-link">Analytics</a>
+          </li><li>
+            <a href="/portfolio/support" class="nav-link">Support</a>
+          </li>
+    </ul>
+  </div>
+</nav>
+    
+  
+  <main id="main" class="wrap">
+    <article class="article">
+      <header class="article-head">
+        <a class="back-link" href="./blog">← all posts</a>
+        <div class="post-meta" style="margin-bottom:10px"><span>Experience</span></div>
+        <h1 class="article-title">My Internship at ASOOBI Pvt Ltd: Building Fast, Clean UIs</h1>
+        <p class="article-desc">Moving from college projects to real user-facing work: 40% faster load speed, cleaner Tailwind UIs, and fewer bugs.</p>
+
+        <div class="author">
+          <picture style="display: contents">
+  <source type="image/avif" srcset="/portfolio/_astro/portrait-real.CyBhp2CU_2oQ972.avif 1x, /portfolio/_astro/portrait-real.CyBhp2CU_Z2doGUK.avif 2x, /portfolio/_astro/portrait-real.CyBhp2CU_2oOexI.avif 3x">
+  <source type="image/webp" srcset="/portfolio/_astro/portrait-real.CyBhp2CU_ZWWT3u.webp 1x, /portfolio/_astro/portrait-real.CyBhp2CU_Zv1Bhl.webp 2x, /portfolio/_astro/portrait-real.CyBhp2CU_XIuNV.webp 3x">
+  <img src="/portfolio/_astro/portrait-real.CyBhp2CU_2iO4tm.jpeg" srcset="/portfolio/_astro/portrait-real.CyBhp2CU_2iO4tm.jpeg 1x, /portfolio/_astro/portrait-real.CyBhp2CU_Z2jqLyq.jpeg 2x, /portfolio/_astro/portrait-real.CyBhp2CU_Z2iOoOK.jpeg 3x" alt="Shubhangi Raj" width="36" height="36" loading="lazy" decoding="async">
+</picture>
+          <div>
+            <div class="author-name">Shubhangi Raj</div>
+            <div class="author-meta"><time datetime="2026-04-15">April 2026</time> · 2 min read</div>
+          </div>
+        </div>
+      </header>
+
+      
+  <p>Starting as a <strong>Web Development Intern</strong> at <strong>ASOOBI</strong> in April 2026 (and later stepping into the <strong>Product Engineer</strong> role in October 2026) felt like a huge jump from building college assignments on my laptop. When real users actually load your pages and click through your screens, every tiny decision suddenly matters a lot more.</p>
+
+<h2>What I actually worked on</h2>
+<p>Most of my time went into making the frontend faster, cleaner, and way easier to maintain as features grew:</p>
+
+<ul class="list">
+  <li><strong>Making pages load noticeably faster:</strong> By adding client-side caching, lazy loading, and code splitting in React, page load speed improved by <strong>40%</strong>. Seeing a page feel genuinely snappy after removing unnecessary weight is honestly one of the best feelings in frontend dev.</li>
+  <li><strong>Giving the UI a clean revamp:</strong> Working with React.js and Tailwind CSS, I helped revamp the interface so spacing, typography, and colors felt consistent everywhere — which helped lift user engagement by <strong>25%</strong>.</li>
+  <li><strong>Cutting down repeat bugs:</strong> I built reusable, scalable components with proper API error handling and retry logic, reducing UI bugs by <strong>30%</strong>.</li>
+</ul>
+
+<h2>The biggest difference between college projects and real work</h2>
+<p>In a personal project, if something works once on fast Wi-Fi with zero errors, you celebrate and move on. At work, you start thinking about what happens when an API times out, when someone opens the page on a slow phone, or when another developer has to reuse your component two weeks later.</p>
+
+<p>That habit of caring about both <em>how a product looks</em> and <em>how reliably it runs</em> is something I'll carry into everything I build from here. Really grateful to the team at ASOOBI for the chance to learn by shipping real work!</p>
+
+
+    </article>
+  </main>
+
+    <footer class="footer">
+  <p class="footer-quote">"Ship it to someone who'll actually use it."</p>
+  <p class="footer-made">Designed &amp; Made with <span class="heart" aria-hidden="true"> <3 </span></p>
+  <p class="footer-bottom">
+    <span><span data-year>2026</span>. All rights reserved</span>
+    <span data-clock-24>--:--:-- IST</span>
+  </p>
+</footer>
+  </body>
+</html>

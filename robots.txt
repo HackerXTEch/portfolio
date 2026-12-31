@@ -1,0 +1,5 @@
+# https://hackerxtech.github.io/portfolio/
+User-agent: *
+Allow: /
+
+Sitemap: https://hackerxtech.github.io/portfolio/sitemap-index.xml

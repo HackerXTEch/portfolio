@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EduPulse — Shubhangi Raj</title>
+    <meta name="description" content="EduPulse: AI-Powered Student Dropout Prediction &amp; Intervention System. AI-Powered Student Dropout Prediction &amp; Intervention System. Full-stack ML platform with a FastAPI backend, Pydantic-validated REST endpoints (/predict/dropout, /predict/analyze, /chat/student), and a Streamlit dashboard with Plotly visualizations.">
+    <meta name="author" content="Shubhangi Raj">
+    <meta name="theme-color" content="#0b0d0e">
+
+    <link rel="canonical" href="https://hackerxtech.github.io/portfolio/project-edupulse">
+
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="EduPulse — AI-Powered Student Dropout Prediction &amp; Intervention System">
+<meta property="og:description" content="AI-Powered Student Dropout Prediction &amp; Intervention System. Full-stack ML platform with a FastAPI backend, Pydantic-validated REST endpoints (/predict/dropout, /predict/analyze, /chat/student), and a Streamlit dashboard with Plotly visualizations.">
+<meta property="og:url" content="https://hackerxtech.github.io/portfolio/project-edupulse">
+<meta property="og:site_name" content="Shubhangi Raj">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://opengraph.githubassets.com/1/HackerXTEch/EduPulse">
+<meta property="og:image:alt" content="EduPulse repository preview">
+
+
+
+
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="EduPulse — AI-Powered Student Dropout Prediction &amp; Intervention System">
+<meta name="twitter:description" content="AI-Powered Student Dropout Prediction &amp; Intervention System. Full-stack ML platform with a FastAPI backend, Pydantic-validated REST endpoints (/predict/dropout, /predict/analyze, /chat/student), and a Streamlit dashboard with Plotly visualizations.">
+<meta name="twitter:image" content="https://opengraph.githubassets.com/1/HackerXTEch/EduPulse">
+<meta name="twitter:image:alt" content="EduPulse repository preview">
+
+<link rel="alternate" type="application/rss+xml" title="Shubhangi Raj — Blog" href="https://hackerxtech.github.io/portfolio/rss.xml">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hackerxtech.github.io/portfolio/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://hackerxtech.github.io/portfolio/projects"},{"@type":"ListItem","position":3,"name":"EduPulse","item":"https://hackerxtech.github.io/portfolio/project-edupulse"}]}</script>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0d0e'/><text x='50' y='68' font-family='monospace' font-size='56' font-weight='700' fill='%23ffffff' text-anchor='middle'>S</text></svg>">
+
+    <link rel="preload" href="/portfolio/fonts/figtree-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/portfolio/fonts/jetbrains-mono-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script type="module" src="/portfolio/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BOHbIZYi.js"></script>
+
+    
+  <link rel="stylesheet" href="/portfolio/_astro/BaseLayout.-L03YBHl.css">
+<style>.proj-hero-frame[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);position:relative;overflow:hidden}.proj-hero-frame[data-astro-cid-s2pc53hc] img[data-astro-cid-s2pc53hc]{object-fit:cover;width:100%;height:auto;max-height:380px;display:block}.proj-stat-label[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--text-dim);margin-bottom:6px;font-size:.72rem;display:block}.proj-stat-value[data-astro-cid-s2pc53hc]{color:var(--text-primary);font-size:1.05rem;font-weight:600;display:block}.proj-endpoints[data-astro-cid-s2pc53hc]{flex-direction:column;gap:14px;display:flex}.proj-endpoint[data-astro-cid-s2pc53hc]{border-bottom:1px solid var(--border-default);grid-template-columns:auto 1fr;align-items:center;gap:4px 10px;padding-bottom:12px;display:grid}.proj-endpoint[data-astro-cid-s2pc53hc]:last-child{border-bottom:0;padding-bottom:0}.proj-method[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);border-radius:var(--radius-sm,4px);background:var(--bg-surface);border:1px solid var(--border-default);color:var(--text-primary);padding:2px 7px;font-size:.72rem;font-weight:600}.proj-route[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);color:var(--text-primary);font-size:.85rem}.proj-ep-desc[data-astro-cid-s2pc53hc]{grid-column:1/-1;color:var(--text-muted)!important;margin:2px 0 0!important;font-size:.88rem!important}.proj-code[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);font-family:var(--font-mono);color:var(--text-secondary);margin:0;padding:16px 18px;font-size:.8rem;line-height:1.65;overflow-x:auto}.proj-gallery[data-astro-cid-s2pc53hc]{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;display:grid}@media (width<=640px){.proj-gallery[data-astro-cid-s2pc53hc]{grid-template-columns:1fr}}.proj-shot[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);margin:0;overflow:hidden}.proj-shot[data-astro-cid-s2pc53hc] img[data-astro-cid-s2pc53hc]{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;transition:transform var(--duration-slow) ease;display:block}.proj-shot[data-astro-cid-s2pc53hc]:hover img[data-astro-cid-s2pc53hc]{transform:scale(1.02)}.proj-shot[data-astro-cid-s2pc53hc] figcaption[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);color:var(--text-dim);border-top:1px solid var(--border-default);padding:10px 12px;font-size:.75rem}.proj-nav[data-astro-cid-s2pc53hc]{flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:24px;display:flex}
+</style><script type="module" src="/portfolio/_astro/page.B3sWyS9n.js"></script></head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Primary">
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li>
+            <a href="/portfolio/" class="nav-link">Home</a>
+          </li><li>
+            <a href="/portfolio/projects" class="nav-link is-active" aria-current="page">Projects</a>
+          </li><li>
+            <a href="/portfolio/blog" class="nav-link">Blog</a>
+          </li><li>
+            <a href="/portfolio/resume" class="nav-link">Resume</a>
+          </li><li>
+            <a href="/portfolio/analytics" class="nav-link">Analytics</a>
+          </li><li>
+            <a href="/portfolio/support" class="nav-link">Support</a>
+          </li>
+    </ul>
+  </div>
+</nav>
+    
+  <main id="main" class="wrap" data-astro-cid-s2pc53hc>
+    <article class="article" data-astro-cid-s2pc53hc>
+      <header class="article-head" data-astro-cid-s2pc53hc>
+        <a class="back-link" href="./projects" data-astro-cid-s2pc53hc>← all projects</a>
+
+        <div class="post-meta" style="margin-bottom:10px" data-astro-cid-s2pc53hc>
+          <span data-astro-cid-s2pc53hc>AI / Machine Learning · Full-Stack</span>
+          <span class="sep" data-astro-cid-s2pc53hc>·</span>
+          <span data-astro-cid-s2pc53hc>Completed · Open Source</span>
+        </div>
+
+        <h1 class="article-title" data-astro-cid-s2pc53hc>EduPulse</h1>
+        <p class="article-desc" data-astro-cid-s2pc53hc>AI-Powered Student Dropout Prediction &amp; Intervention System</p>
+
+        <div class="social-row" style="margin-top:18px" data-astro-cid-s2pc53hc>
+          <a class="btn" href="https://github.com/HackerXTEch/EduPulse" target="_blank" rel="noopener" data-astro-cid-s2pc53hc>
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" data-astro-cid-s2pc53hc>
+                <path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.04 1.78 2.72 1.27 3.38.97.1-.75.4-1.27.73-1.56-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.07.78 2.15v3.19c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12A11.5 11.5 0 0 0 12 .5Z" data-astro-cid-s2pc53hc></path>
+              </svg>
+              View on GitHub
+            </a>
+          <a class="btn" href="./projects" data-astro-cid-s2pc53hc>All Projects</a>
+          <a class="btn" href="./" data-astro-cid-s2pc53hc>Home</a>
+        </div>
+      </header>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+          <div class="proj-hero-frame" data-astro-cid-s2pc53hc>
+            <img src="https://opengraph.githubassets.com/1/HackerXTEch/EduPulse" alt="EduPulse repository preview" loading="eager" data-astro-cid-s2pc53hc>
+            <span class="banner-badge" data-astro-cid-s2pc53hc>98.7% F1-score</span>
+            <span class="banner-badge right" data-astro-cid-s2pc53hc>ML · RAG</span>
+          </div>
+        </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <div class="grid-2" data-astro-cid-s2pc53hc>
+          <div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Model Performance</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>98.7% F1-score</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Training Dataset</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>50K+ records</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Ensemble Models</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>RF · XGBoost · LightGBM</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Vector Store</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>ChromaDB (RAG)</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Overview</h2>
+        <p data-astro-cid-s2pc53hc>EduPulse is a full-stack machine learning and Explainable AI (XAI) platform designed to predict student dropout risk using academic, behavioral, and socioeconomic data, then translate predictions into clear root-cause reasoning and actionable intervention plans.</p><p data-astro-cid-s2pc53hc>Beyond binary risk scoring, it pairs ensemble ML models (Random Forest, XGBoost, and LightGBM) trained on 50K+ student records with a RAG-based conversational AI mentor backed by LangChain, ChromaDB, and Groq API — all served through a FastAPI backend and a dual-column Streamlit dashboard.</p>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Key Features</h2>
+        <div class="grid-2" data-astro-cid-s2pc53hc>
+          <div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Explainable AI (XAI) Reasoning Engine</h3>
+              <p data-astro-cid-s2pc53hc>Synthesizes model probabilities and feature contributions from LightGBM, XGBoost, and Random Forest into plain-language diagnostic summaries explaining why a student is flagged safe or at risk.</p>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Dynamic &quot;What-If&quot; Intervention Simulator</h3>
+              <p data-astro-cid-s2pc53hc>Re-runs model inference on modified input features alongside rule-based intervention logic to quantify how specific actions shift dropout risk for academic advisors.</p>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Conversational RAG AI Mentor</h3>
+              <p data-astro-cid-s2pc53hc>Uses LangChain, ChromaDB vector storage, and Groq API to ground LLM-generated advice in historical teacher notes, reducing hallucinations during advisor and student conversations.</p>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Dual-Column Streamlit Dashboard</h3>
+              <p data-astro-cid-s2pc53hc>Pairs a conversational AI mentor on the left with an on-demand document artifact panel on the right featuring Plotly visualizations, risk gauges, radar charts, and model comparison tables.</p>
+            </div>
+        </div>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+          <h2 class="section-title" data-astro-cid-s2pc53hc>API Endpoints</h2>
+          <div class="boxed proj-endpoints" data-astro-cid-s2pc53hc>
+            <div class="proj-endpoint" data-astro-cid-s2pc53hc>
+                <span class="proj-method" data-astro-cid-s2pc53hc>POST</span>
+                <code class="proj-route" data-astro-cid-s2pc53hc>/predict/dropout</code>
+                <p class="proj-ep-desc" data-astro-cid-s2pc53hc>Runs numeric inference to return dropout probability along with quantified &quot;What-If&quot; risk-reduction estimates.</p>
+              </div><div class="proj-endpoint" data-astro-cid-s2pc53hc>
+                <span class="proj-method" data-astro-cid-s2pc53hc>POST</span>
+                <code class="proj-route" data-astro-cid-s2pc53hc>/predict/analyze</code>
+                <p class="proj-ep-desc" data-astro-cid-s2pc53hc>Calls the Reasoning and Intervention engines to return LLM-generated root-cause analysis and prescriptive plans.</p>
+              </div><div class="proj-endpoint" data-astro-cid-s2pc53hc>
+                <span class="proj-method" data-astro-cid-s2pc53hc>POST</span>
+                <code class="proj-route" data-astro-cid-s2pc53hc>/chat/student</code>
+                <p class="proj-ep-desc" data-astro-cid-s2pc53hc>Engages the RAG-grounded conversational mentor using the student profile, current risk score, and retrieved teacher notes.</p>
+              </div><div class="proj-endpoint" data-astro-cid-s2pc53hc>
+                <span class="proj-method" data-astro-cid-s2pc53hc>GET</span>
+                <code class="proj-route" data-astro-cid-s2pc53hc>/metrics</code>
+                <p class="proj-ep-desc" data-astro-cid-s2pc53hc>Fetches the latest model evaluation metrics (F1, Accuracy, Precision, Recall) for dashboard reporting.</p>
+              </div>
+          </div>
+        </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+          <h2 class="section-title" data-astro-cid-s2pc53hc>Project Structure</h2>
+          <pre class="proj-code" data-astro-cid-s2pc53hc><code data-astro-cid-s2pc53hc>EduPulse/
+├── api/
+│   └── main.py              # FastAPI REST endpoints (/predict/dropout, /predict/analyze, /chat/student, /metrics)
+├── dashboard/
+│   ├── app.py               # Dual-column Streamlit UI + artifact panel
+│   └── chat_assistant.py    # Conversational AI mentor components
+├── data/
+│   ├── generate_data.py     # 50K+ synthetic student records generator
+│   └── generate_teacher_notes.py
+├── models/                  # Trained .pkl models &amp; evaluation metadata
+├── scripts/
+│   └── train_pipeline.py    # End-to-end ingestion, training &amp; evaluation
+└── src/
+    ├── ingestion/  preprocessing/  training/  evaluation/
+    ├── reasoning/           # Explainable AI (XAI) engine
+    ├── intervention/        # What-If &amp; rule-based mitigation logic
+    ├── rag/                 # LangChain + ChromaDB retriever &amp; vector store
+    └── services/            # External LLM &amp; DB service wrappers</code></pre>
+        </section>
+
+      
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Tech Stack</h2>
+        <div class="boxed" data-astro-cid-s2pc53hc>
+          <div class="tech-row" data-astro-cid-s2pc53hc>
+            <span class="tech" data-astro-cid-s2pc53hc>Python 3.11+</span><span class="tech" data-astro-cid-s2pc53hc>FastAPI</span><span class="tech" data-astro-cid-s2pc53hc>Pydantic</span><span class="tech" data-astro-cid-s2pc53hc>Streamlit</span><span class="tech" data-astro-cid-s2pc53hc>Plotly</span><span class="tech" data-astro-cid-s2pc53hc>Scikit-learn</span><span class="tech" data-astro-cid-s2pc53hc>XGBoost</span><span class="tech" data-astro-cid-s2pc53hc>LightGBM</span><span class="tech" data-astro-cid-s2pc53hc>LangChain</span><span class="tech" data-astro-cid-s2pc53hc>ChromaDB</span><span class="tech" data-astro-cid-s2pc53hc>Groq API</span><span class="tech" data-astro-cid-s2pc53hc>Uvicorn</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+          <h2 class="section-title" data-astro-cid-s2pc53hc>Run Locally</h2>
+          <pre class="proj-code" data-astro-cid-s2pc53hc><code data-astro-cid-s2pc53hc>git clone https://github.com/HackerXTEch/EduPulse.git
+cd EduPulse
+
+python -m venv venv
+venv\Scripts\activate        # macOS/Linux: source venv/bin/activate
+pip install -r requirements.txt
+
+# Add GROQ_API_KEY to a local .env file
+python data/generate_data.py
+python data/generate_teacher_notes.py
+python scripts/train_pipeline.py
+
+# Start FastAPI backend (http://localhost:8000/docs)
+python -m uvicorn api.main:app --reload
+
+# Start Streamlit dashboard (http://localhost:8501)
+python -m streamlit run dashboard/app.py</code></pre>
+        </section>
+
+      <footer class="article-foot proj-nav" data-astro-cid-s2pc53hc>
+        <a class="btn" href="./projects" data-astro-cid-s2pc53hc>← All projects</a>
+        <a class="btn" href="./project-urbanfit" data-astro-cid-s2pc53hc>UrbanFit →</a>
+      </footer>
+    </article>
+  </main>
+
+    <footer class="footer">
+  <p class="footer-quote">"Ship it to someone who'll actually use it."</p>
+  <p class="footer-made">Designed &amp; Made with <span class="heart" aria-hidden="true"> <3 </span></p>
+  <p class="footer-bottom">
+    <span><span data-year>2026</span>. All rights reserved</span>
+    <span data-clock-24>--:--:-- IST</span>
+  </p>
+</footer>
+  </body>
+</html>

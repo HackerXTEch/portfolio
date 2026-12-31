@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Jharkhand Exit Poll Dashboard — Shubhangi Raj</title>
+    <meta name="description" content="Jharkhand Exit Poll Dashboard: Survey Analytics &amp; Geospatial Visualization in R. Visual dashboard built in R summarizing 500+ survey entries across 5 constituencies, with interactive ggplot2 bar charts, pie charts, and choropleth maps illustrating party-wise vote share and voter turnout trends across Jharkhand districts.">
+    <meta name="author" content="Shubhangi Raj">
+    <meta name="theme-color" content="#0b0d0e">
+
+    <link rel="canonical" href="https://hackerxtech.github.io/portfolio/project-jharkhand-exit-poll">
+
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jharkhand Exit Poll Dashboard — Survey Analytics &amp; Geospatial Visualization in R">
+<meta property="og:description" content="Visual dashboard built in R summarizing 500+ survey entries across 5 constituencies, with interactive ggplot2 bar charts, pie charts, and choropleth maps illustrating party-wise vote share and voter turnout trends across Jharkhand districts.">
+<meta property="og:url" content="https://hackerxtech.github.io/portfolio/project-jharkhand-exit-poll">
+<meta property="og:site_name" content="Shubhangi Raj">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://hackerxtech.github.io/portfolio/og/default.png">
+<meta property="og:image:alt" content="Jharkhand Exit Poll Dashboard preview">
+
+
+
+
+
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jharkhand Exit Poll Dashboard — Survey Analytics &amp; Geospatial Visualization in R">
+<meta name="twitter:description" content="Visual dashboard built in R summarizing 500+ survey entries across 5 constituencies, with interactive ggplot2 bar charts, pie charts, and choropleth maps illustrating party-wise vote share and voter turnout trends across Jharkhand districts.">
+<meta name="twitter:image" content="https://hackerxtech.github.io/portfolio/og/default.png">
+<meta name="twitter:image:alt" content="Jharkhand Exit Poll Dashboard preview">
+
+<link rel="alternate" type="application/rss+xml" title="Shubhangi Raj — Blog" href="https://hackerxtech.github.io/portfolio/rss.xml">
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hackerxtech.github.io/portfolio/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://hackerxtech.github.io/portfolio/projects"},{"@type":"ListItem","position":3,"name":"Jharkhand Exit Poll Dashboard","item":"https://hackerxtech.github.io/portfolio/project-jharkhand-exit-poll"}]}</script>
+
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b0d0e'/><text x='50' y='68' font-family='monospace' font-size='56' font-weight='700' fill='%23ffffff' text-anchor='middle'>S</text></svg>">
+
+    <link rel="preload" href="/portfolio/fonts/figtree-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/portfolio/fonts/jetbrains-mono-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+
+    <script type="module" src="/portfolio/_astro/BaseLayout.astro_astro_type_script_index_0_lang.BOHbIZYi.js"></script>
+
+    
+  <link rel="stylesheet" href="/portfolio/_astro/BaseLayout.-L03YBHl.css">
+<style>.proj-hero-frame[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);position:relative;overflow:hidden}.proj-hero-frame[data-astro-cid-s2pc53hc] img[data-astro-cid-s2pc53hc]{object-fit:cover;width:100%;height:auto;max-height:380px;display:block}.proj-stat-label[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--text-dim);margin-bottom:6px;font-size:.72rem;display:block}.proj-stat-value[data-astro-cid-s2pc53hc]{color:var(--text-primary);font-size:1.05rem;font-weight:600;display:block}.proj-endpoints[data-astro-cid-s2pc53hc]{flex-direction:column;gap:14px;display:flex}.proj-endpoint[data-astro-cid-s2pc53hc]{border-bottom:1px solid var(--border-default);grid-template-columns:auto 1fr;align-items:center;gap:4px 10px;padding-bottom:12px;display:grid}.proj-endpoint[data-astro-cid-s2pc53hc]:last-child{border-bottom:0;padding-bottom:0}.proj-method[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);border-radius:var(--radius-sm,4px);background:var(--bg-surface);border:1px solid var(--border-default);color:var(--text-primary);padding:2px 7px;font-size:.72rem;font-weight:600}.proj-route[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);color:var(--text-primary);font-size:.85rem}.proj-ep-desc[data-astro-cid-s2pc53hc]{grid-column:1/-1;color:var(--text-muted)!important;margin:2px 0 0!important;font-size:.88rem!important}.proj-code[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);font-family:var(--font-mono);color:var(--text-secondary);margin:0;padding:16px 18px;font-size:.8rem;line-height:1.65;overflow-x:auto}.proj-gallery[data-astro-cid-s2pc53hc]{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;display:grid}@media (width<=640px){.proj-gallery[data-astro-cid-s2pc53hc]{grid-template-columns:1fr}}.proj-shot[data-astro-cid-s2pc53hc]{border-radius:var(--radius-lg);border:1px solid var(--border-default);background:var(--bg-surface);margin:0;overflow:hidden}.proj-shot[data-astro-cid-s2pc53hc] img[data-astro-cid-s2pc53hc]{aspect-ratio:16/10;object-fit:cover;object-position:top;width:100%;transition:transform var(--duration-slow) ease;display:block}.proj-shot[data-astro-cid-s2pc53hc]:hover img[data-astro-cid-s2pc53hc]{transform:scale(1.02)}.proj-shot[data-astro-cid-s2pc53hc] figcaption[data-astro-cid-s2pc53hc]{font-family:var(--font-mono);color:var(--text-dim);border-top:1px solid var(--border-default);padding:10px 12px;font-size:.75rem}.proj-nav[data-astro-cid-s2pc53hc]{flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:24px;display:flex}
+</style><script type="module" src="/portfolio/_astro/page.B3sWyS9n.js"></script></head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <nav class="navbar" aria-label="Primary">
+  <div class="nav-inner">
+    <ul class="nav-links">
+      <li>
+            <a href="/portfolio/" class="nav-link">Home</a>
+          </li><li>
+            <a href="/portfolio/projects" class="nav-link is-active" aria-current="page">Projects</a>
+          </li><li>
+            <a href="/portfolio/blog" class="nav-link">Blog</a>
+          </li><li>
+            <a href="/portfolio/resume" class="nav-link">Resume</a>
+          </li><li>
+            <a href="/portfolio/analytics" class="nav-link">Analytics</a>
+          </li><li>
+            <a href="/portfolio/support" class="nav-link">Support</a>
+          </li>
+    </ul>
+  </div>
+</nav>
+    
+  <main id="main" class="wrap" data-astro-cid-s2pc53hc>
+    <article class="article" data-astro-cid-s2pc53hc>
+      <header class="article-head" data-astro-cid-s2pc53hc>
+        <a class="back-link" href="./projects" data-astro-cid-s2pc53hc>← all projects</a>
+
+        <div class="post-meta" style="margin-bottom:10px" data-astro-cid-s2pc53hc>
+          <span data-astro-cid-s2pc53hc>Data Visualization &amp; Analytics</span>
+          <span class="sep" data-astro-cid-s2pc53hc>·</span>
+          <span data-astro-cid-s2pc53hc>Completed</span>
+        </div>
+
+        <h1 class="article-title" data-astro-cid-s2pc53hc>Jharkhand Exit Poll Dashboard</h1>
+        <p class="article-desc" data-astro-cid-s2pc53hc>Survey Analytics &amp; Geospatial Visualization in R</p>
+
+        <div class="social-row" style="margin-top:18px" data-astro-cid-s2pc53hc>
+          
+          <a class="btn" href="./projects" data-astro-cid-s2pc53hc>All Projects</a>
+          <a class="btn" href="./" data-astro-cid-s2pc53hc>Home</a>
+        </div>
+      </header>
+
+      
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <div class="grid-2" data-astro-cid-s2pc53hc>
+          <div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Survey Sample</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>500+ entries</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Coverage</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>5 constituencies</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Language</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>R</span>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <span class="proj-stat-label" data-astro-cid-s2pc53hc>Chart Library</span>
+              <span class="proj-stat-value" data-astro-cid-s2pc53hc>ggplot2</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Overview</h2>
+        <p data-astro-cid-s2pc53hc>The Jharkhand Exit Poll Dashboard analyzes 500+ survey entries collected across 5 constituencies to present clear, accessible summaries of party-wise vote share and district-level voter turnout trends.</p><p data-astro-cid-s2pc53hc>Built entirely in R using ggplot2, it combines comparative bar charts, proportional pie charts, and geographic choropleth maps so viewers can spot regional voting patterns at a glance.</p>
+      </section>
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Key Features</h2>
+        <div class="grid-2" data-astro-cid-s2pc53hc>
+          <div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Multi-Constituency Survey Aggregation</h3>
+              <p data-astro-cid-s2pc53hc>Processes and summarizes 500+ survey entries across 5 constituencies to compute party-wise vote share and regional turnout metrics.</p>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>Comparative Bar &amp; Pie Charts</h3>
+              <p data-astro-cid-s2pc53hc>Uses ggplot2 bar charts and pie charts to present clean visual comparisons of party preference and voter composition.</p>
+            </div><div class="card" data-astro-cid-s2pc53hc>
+              <h3 data-astro-cid-s2pc53hc>District-Level Choropleth Maps</h3>
+              <p data-astro-cid-s2pc53hc>Renders geographic choropleth maps illustrating voter turnout and vote share variation across Jharkhand districts.</p>
+            </div>
+        </div>
+      </section>
+
+      
+
+      
+
+      
+
+      <section class="section" data-astro-cid-s2pc53hc>
+        <h2 class="section-title" data-astro-cid-s2pc53hc>Tech Stack</h2>
+        <div class="boxed" data-astro-cid-s2pc53hc>
+          <div class="tech-row" data-astro-cid-s2pc53hc>
+            <span class="tech" data-astro-cid-s2pc53hc>R</span><span class="tech" data-astro-cid-s2pc53hc>ggplot2</span><span class="tech" data-astro-cid-s2pc53hc>Data Visualization</span><span class="tech" data-astro-cid-s2pc53hc>Survey Analysis</span><span class="tech" data-astro-cid-s2pc53hc>Choropleth Mapping</span>
+          </div>
+        </div>
+      </section>
+
+      
+
+      <footer class="article-foot proj-nav" data-astro-cid-s2pc53hc>
+        <a class="btn" href="./project-urban-brew" data-astro-cid-s2pc53hc>← Urban Brew</a>
+        <a class="btn" href="./projects" data-astro-cid-s2pc53hc>All projects →</a>
+      </footer>
+    </article>
+  </main>
+
+    <footer class="footer">
+  <p class="footer-quote">"Ship it to someone who'll actually use it."</p>
+  <p class="footer-made">Designed &amp; Made with <span class="heart" aria-hidden="true"> <3 </span></p>
+  <p class="footer-bottom">
+    <span><span data-year>2026</span>. All rights reserved</span>
+    <span data-clock-24>--:--:-- IST</span>
+  </p>
+</footer>
+  </body>
+</html>
