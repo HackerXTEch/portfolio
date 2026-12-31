@@ -6,7 +6,7 @@
  * box), no `BreadcrumbList` (so posts had no trail in results) and no
  * `CollectionPage` on the blog index.
  */
-export const SITE_URL = 'https://www.salmanwnl.in';
+export const SITE_URL = 'https://hackerxtech.github.io/portfolio';
 export const AUTHOR_NAME = 'Shubhangi Raj';
 export const AUTHOR_GITHUB = 'https://github.com/HackerXTEch';
 export const AUTHOR_LINKEDIN = 'https://www.linkedin.com/in/shubhangiraj/';
@@ -14,7 +14,11 @@ export const AUTHOR_X = 'https://x.com/ShubhBani0204';
 
 type Json = Record<string, unknown>;
 
-const abs = (path: string): string => new URL(path.replace(/^\.\//, '/'), SITE_URL).href;
+const abs = (path: string): string => {
+  const base = SITE_URL.replace(/\/+$/, '');
+  const rel = path.replace(/^(?:\.\/|\/)+/, '');
+  return rel ? `${base}/${rel}` : `${base}/`;
+};
 
 /** v1's Person block, kept field-for-field, plus the image and a stable @id. */
 export function person(): Json {

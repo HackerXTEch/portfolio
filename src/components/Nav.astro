@@ -10,7 +10,10 @@ const links = [
   { href: '/support', label: 'Support', match: '/support' },
 ] as const;
 
-const current = routeKey(Astro.url.pathname);
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const rawPath = Astro.url.pathname;
+const localPath = base && rawPath.startsWith(base) ? rawPath.slice(base.length) || '/' : rawPath;
+const current = routeKey(localPath);
 
 function isActive(match: string): boolean {
   if (match === '/') return current === '/';

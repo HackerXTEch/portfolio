@@ -24,12 +24,12 @@ export async function GET(context: APIContext) {
     title: 'Shubhangi Raj — Blog',
     description:
       'Simple notes by Shubhangi Raj on certificates, workshops, internships, and full-stack projects.',
-    site: context.site ?? SITE_URL,
+    site: `${SITE_URL.replace(/\/+$/, '')}/`,
     trailingSlash: false,
     items: sorted.map((post) => ({
       title: post.ogTitle ?? post.title,
       description: post.ogDescription ?? post.description,
-      link: `/${post.slug}`,
+      link: post.slug,
       ...(post.publishedTime ? { pubDate: new Date(post.publishedTime) } : {}),
       ...(post.jsonLd?.keywords
         ? { categories: post.jsonLd.keywords.split(',').map((k) => k.trim()) }

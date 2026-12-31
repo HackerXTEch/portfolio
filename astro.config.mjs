@@ -8,10 +8,11 @@ import sitemap from '@astrojs/sitemap';
  * `site` must match the canonical host exactly or every generated canonical
  * URL, sitemap entry and absolute og:image will point at a redirect.
  */
-export const SITE_URL = 'https://www.salmanwnl.in';
+export const SITE_URL = 'https://hackerxtech.github.io';
 
 export default defineConfig({
   site: SITE_URL,
+  base: '/portfolio',
   output: 'static',
   // v1 URLs carry no trailing slash: /projects, not /projects/.
   trailingSlash: 'never',
